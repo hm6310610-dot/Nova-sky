@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./dist/output.css">
+  <title>NovaSky</title>
+  <link rel="icon" type="image/png" href="icon-title.png">
+  <link rel="stylesheet" href="input.css">
+  <link rel="stylesheet" href="../dist/output.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="tailwind.config.js">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+  <header class="h-20">
+    <nav class="fixed inset-x-0 top-0 z-50 bg-[#00183C]">
+
+      <div class="container mx-auto flex h-20 items-center justify-between px-6 lg:px-10">
+
+        <a href="#">
+          <img src="logo.png" alt="NovaSky" class="h-12 w-auto lg:h-14">
+        </a>
+
+        <ul class="flex items-center gap-10 text-xl font-medium text-white">
+          <li><a href="#" class="text-white hover:text-cyan-400">Home</a></li>
+          <li><a href="#" class="text-white hover:text-cyan-400">Plans</a></li>
+          <li><a href="#" class="text-white hover:text-cyan-400">Business</a></li>
+          <li><a href="#" class="text-white hover:text-cyan-400">Coverage</a></li>
+          <li><a href="#" class="text-white hover:text-cyan-400">Help</a></li>
+        </ul>
+
+        <div class="text-white bg-blue-500 p-3 rounded-lg font-semibold transition duration-300 hover:bg-cyan-400">
+          <a href="#">My Account</a>
+          <i class="fa-solid fa-user"></i>
+        </div>
+
+      </div>
+
+    </nav>
+  </header>
+  <main>
+    <section class="relative overflow-hidden bg-[#00183c] ">
+      <img class="absolute inset-0 h-full w-full object-cover" src="hero-img.png" alt="" srcset="">
+      <div class="absolute inset-0 bg-linear-to-r vai-bg-[#00183c]/80 to-transparent"></div>
+      <div class="hero-haze-overlay"></div>
+      <div class="relative z-10 mx-auto container px-5 py-14 sm:px-6 sm:py-24 lg:px-10 lg:py-40">
+        <div class="max-w-xl">
+          <h1
+            class="text-4xl font-bold leading-[1.1] tracking-tight text-white sm:text-5xl sm:leading-tight lg:text-7xl xl:text-[85px] xl:whitespace-nowrap">
+            Connect
+            <span class="text-sky-300">higher.</span>
+          </h1>
+          <p
+            class="mt-4 max-w-sm text-sm leading-relaxed text-white sm:mt-6 sm:max-w-md sm:text-base lg:text-lg xl:text-xl">
+            The next-generation mobile network designed for you, in Switzerland and beyond.</p>
+          <div>
+            <div class="mt-6 flex flex-col items-start gap-3 sm:mt-10 sm:flex-row sm:gap-4">
+              <a href="#"
+                class="inline-flex items-center justify-center text-white bg-blue-500 p-3 rounded-lg font-semibold transition duration-300   hover:bg-cyan-400">Explore
+                Our Plans</a>
+              <a href="#"
+                class="inline-flex items-center justify-center text-white bg-transparent border-2 p-3 rounded-lg font-semibold transition duration-300 hover:bg-white/30">Activate
+                an eSIM</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-[#00183c]">
+      <div class="mx-auto container px-5 py-14 sm:px-6 sm:py-20 lg:px-10">
+        <div class="grid gap-6 pt-4 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+          <article class="flex flex-col rounded-xl bg-white/10 p-6 lg:p-8 ">
+            <header>
+              <h3 class="text-2xl font-bold text-white lg:text-3xl">NovaSky <span class="text-blue-300">One</span></h3>
+              <p class="mt-2 text-sm text-white lg:text-base">Everything you need for everyday use</p>
+            </header>
+            <div class="mt-6 flex items-end gap-1">
+              <span class="pb-1 text-sm font-medium text-white">CHF</span>
+              <span class="text-4xl font-bold leading-none text-white lg:text-5xl">24.90</span>
+              <span class="pb-1 text-sm text-white">/month</span>
+            </div>
+            <ul class="mt-8 flex flex-1 flex-col gap-4">
+              <li class="items-start gap-3"><i class="fa-solid fa-signal text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">25 GB in 5G Switzerland</span></li>
+              <li class="items-start gap-3"><i class="fa-solid fa-phone text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">Unlimited Calls within Switzerland</span></li>
+              <li class="items-start gap-3"><i class="fa-solid fa-message text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">Unlimited SMS within Switzerland</span></li>
+              <li class="items-start gap-3"><i class="fa-solid fa-wifi text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">Hotspot included</span></li>
+              <li class="items-start gap-3"><i class="fa-regular fa-circle-check text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">No commitment</span></li>
+
+            </ul>
+            <div class="mt-8">
+              <a href=""
+                class="flex w-full items-center justify-center rounded-md  bg-blue-500  px-6 py-3 text-sm font-semibold text-white transition-opacity duration-200 hover:opacity-90">Choose
+                One</a>
+              <a href=""
+                class="mt-4 flex items-center justify-center gap-1 text-sm font-medium text-white transition-colors duration-200 hover:text-blue-300">More
+                details <i class="fa-solid fa-angle-right"></i></a>
+            </div>
+          </article>
+          <article class="relative flex flex-col rounded-xl  bg-white/10 p-6 lg:p-8 border border-blue-400">
+            <span
+              class="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-blue-400 px-4 py-1 text-xs font-bold tracking-wide text-white">POPULAR</span>
+            <header>
+              <h3 class="text-2xl font-bold text-white lg:text-3xl">NovaSky <span class="text-blue-300">One</span></h3>
+              <p class="mt-2 text-sm text-white lg:text-base">Everything you need for everyday use</p>
+            </header>
+            <div class="mt-6 flex items-end gap-1">
+              <span class="pb-1 text-sm font-medium text-white">CHF</span>
+              <span class="text-4xl font-bold leading-none text-white lg:text-5xl">24.90</span>
+              <span class="pb-1 text-sm text-white">/month</span>
+            </div>
+            <ul class="mt-8 flex flex-1 flex-col gap-4">
+              <li class="items-start gap-3"><i class="fa-solid fa-signal text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">80 GB in 5G Switzerland & EU</span></li>
+              <li class="items-start gap-3"><i class="fa-solid fa-phone text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">Unlimited Calls within Switzerland</span></li>
+              <li class="items-start gap-3"><i class="fa-solid fa-message text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">Unlimited SMS within Switzerland & EU</span></li>
+              <li class="items-start gap-3"><i class="fa-solid fa-wifi text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">Hotspot included</span></li>
+              <li class="items-start gap-3"><i class="fa-solid fa-globe text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">Roaming in EU included</span></li>
+              <li class="items-start gap-3"><i class="fa-regular fa-circle-check text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">No commitment</span></li>
+
+            </ul>
+            <div class="mt-8">
+              <a href=""
+                class="flex w-full items-center justify-center rounded-md  bg-blue-500  px-6 py-3 text-sm font-semibold text-white transition-opacity duration-200 hover:opacity-90">Choose
+                One</a>
+              <a href=""
+                class="mt-4 flex items-center justify-center gap-1 text-sm font-medium text-white transition-colors duration-200 hover:text-blue-300">More
+                details <i class="fa-solid fa-angle-right"></i></a>
+            </div>
+          </article>
+          <article class="flex flex-col rounded-xl bg-white/10 p-6 lg:p-8 ">
+            <header>
+              <h3 class="text-2xl font-bold text-white lg:text-3xl">NovaSky <span class="text-blue-300">One</span></h3>
+              <p class="mt-2 text-sm text-white lg:text-base">Everything you need for everyday use</p>
+            </header>
+            <div class="mt-6 flex items-end gap-1">
+              <span class="pb-1 text-sm font-medium text-white">CHF</span>
+              <span class="text-4xl font-bold leading-none text-white lg:text-5xl">24.90</span>
+              <span class="pb-1 text-sm text-white">/month</span>
+            </div>
+            <ul class="mt-8 flex flex-1 flex-col gap-4">
+              <li class="items-start gap-3"><i class="fa-solid fa-signal text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">150 GB in 5G Switzerland</span></li>
+              <li class="items-start gap-3"><i class="fa-solid fa-phone text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">Unlimited Calls within Switzerland</span></li>
+              <li class="items-start gap-3"><i class="fa-solid fa-message text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">Unlimited SMS within Switzerland & EU</span></li>
+              <li class="items-start gap-3"><i class="fa-solid fa-wifi text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">Hotspot included</span></li>
+              <li class="items-start gap-3"><i class="fa-regular fa-circle-check text-sky-300"></i> <span
+                  class="text-sm leading-snug text-white lg:text-base">No commitment</span></li>
+
+            </ul>
+            <div class="mt-8">
+              <a href=""
+                class="flex w-full items-center justify-center rounded-md  bg-blue-500  px-6 py-3 text-sm font-semibold text-white transition-opacity duration-200 hover:opacity-90">Choose
+                One</a>
+              <a href=""
+                class="mt-4 flex items-center justify-center gap-1 text-sm font-medium text-white transition-colors duration-200 hover:text-blue-300">More
+                details <i class="fa-solid fa-angle-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="bg-[#00183c]">
+      <div class="mx-auto container px-5 py-14 sm:px-6 sm:py-20 lg:px-10">
+        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+          <div class="flex flex-col items-center text-center sm:items-start sm:text-left">
+            <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-white/10 lg:h-16 lg:w-16"><i
+                class="fa-solid fa-gauge-simple-high text-sky-300"></i>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-white lg:text-lg">Ultra-Fast 5G Network</h3>
+            <p class="mt-2 text-sm xl:text-base leading-relaxed text-white">Enjoy a fast and reliable connection
+              wherever you are.</p>
+          </div>
+          <div class="flex flex-col items-center text-center sm:items-start sm:text-left">
+            <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-white/10 lg:h-16 lg:w-16"><i
+                class="fa-solid fa-map-location-dot text-sky-300"></i>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-white lg:text-lg">Nationwide Coverage</h3>
+            <p class="mt-2 text-sm xl:text-base leading-relaxed text-white">Reliable, high-performance coverage across
+              Switzerland.</p>
+          </div>
+          <div class="flex flex-col items-center text-center sm:items-start sm:text-left">
+            <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-white/10 lg:h-16 lg:w-16"><i
+                class="fa-solid fa-phone text-sky-300"></i>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-white lg:text-lg">Unlimited Calls & SMS</h3>
+            <p class="mt-2 text-sm xl:text-base leading-relaxed text-white">Stay connected with your family and friends
+              without limits.</p>
+          </div>
+          <div class="flex flex-col items-center text-center sm:items-start sm:text-left">
+            <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-white/10 lg:h-16 lg:w-16"><i
+                class="fa-solid fa-infinity text-sky-300"></i>
+            </div>
+            <h3 class="mt-4 text-base font-semibold text-white lg:text-lg">No Contract</h3>
+            <p class="mt-2 text-sm xl:text-base leading-relaxed text-white">No long-term commitment. Cancel whenever you
+              want.</p>
+          </div>
+        </div>
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:gap-6">
+          <article class="flex flex-col items-start justify-start rounded-xl bg-white/10 px-6 py-8 text-center">
+            <div class="flex h-16 w-16 items-center justify-center rounded-full bg-[#00183c]">
+              <i class="fa-solid fa-mobile-screen-button text-sky-300 m"></i>
+            </div>
+            <h3 class="mt-3 text-lg xl:text-xl font-semibold text-white">eSIM</h3>
+            <p class="mt-2 text-left text-sm xl:text-base text-white">Activate your plan instantly, no physical SIM
+              needed.</p>
+            <a href="#"
+              class="mt-4 inline-flex items-center gap-2 rounded-md px-5 py-2.5 text-sm font-semibold text-white transition-opacity duration-200 hover:opacity-90 bg-blue-500 p-3  hover:bg-cyan-400">Activate
+              eSIM <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+          <article class="flex flex-col items-start justify-start rounded-xl bg-white/10 px-6 py-8 text-center">
+            <div class="flex h-16 w-16 items-center justify-center rounded-full bg-[#00183c]">
+              <i class="fa-solid fa-tower-broadcast text-sky-300"></i>
+            </div>
+            <h3 class="mt-3 text-lg xl:text-xl font-semibold text-white">Coverage</h3>
+            <p class="mt-2 text-left text-sm xl:text-base text-white">See where NovaSky keeps you connected across
+              Switzerland.</p>
+            <a href="#"
+              class="mt-4 inline-flex items-center gap-2 rounded-md px-5 py-2.5 text-sm font-semibold text-white transition-opacity duration-200 hover:opacity-90 bg-blue-500 p-3  hover:bg-cyan-400">Check
+              Coverage <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+          <article class="flex flex-col items-start justify-start rounded-xl bg-white/10 px-6 py-8 text-center">
+            <div class="flex h-16 w-16 items-center justify-center rounded-full bg-[#00183c]">
+              <i class="fa-regular fa-building text-sky-300"></i>
+            </div>
+            <h3 class="mt-3 text-lg xl:text-xl font-semibold text-white">Business</h3>
+            <p class="mt-2 text-left text-sm xl:text-base text-white">Flexible mobile solutions built for teams and
+              companies.</p>
+            <a href="#"
+              class="mt-4 inline-flex items-center gap-2 rounded-md px-5 py-2.5 text-sm font-semibold text-white transition-opacity duration-200 hover:opacity-90 bg-blue-500 p-3  hover:bg-cyan-400">Learn
+              More <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+          <article class="flex flex-col items-start justify-start rounded-xl bg-white/10 px-6 py-8 text-center">
+            <div class="flex h-16 w-16 items-center justify-center rounded-full bg-[#00183c]">
+              <i class="fa-solid fa-headset text-sky-300"></i>
+            </div>
+            <h3 class="mt-3 text-lg xl:text-xl font-semibold text-white">Support</h3>
+            <p class="mt-2 text-left text-sm xl:text-base text-white">Our team is here to help you every day of the
+              week.</p>
+            <a href="#"
+              class="mt-4 inline-flex items-center gap-2 rounded-md px-5 py-2.5 text-sm font-semibold text-white transition-opacity duration-200 hover:opacity-90 bg-blue-500 p-3  hover:bg-cyan-400">Get
+              Support <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <footer class="bg-[#000F26]">
+      <div class="mx-auto container px-6 pt-[72px] pb-10 lg:px-10">
+        <div class="flex flex-col gap-16 xl:flex-row xl:gap-28 2xl:gap-36">
+          <div class="max-w-sm shrink-0 xl:max-w-xs">
+            <a href=""><img src="logo.png" alt="#" class="h-12 w-auto"></a>
+            <p class="mt-6 text-sm text-white lg:text-base">NovaSky is a modern and innovative mobile network that keeps
+              you connected to what matters most, throughout Switzerland and beyond.</p>
+            <div class="mt-8 flex items-center gap-5 text-white">
+              <a href="" class="text-white transition-colors duration-200 hover:text-blue-300"><i
+                  class="fa-brands fa-facebook-f"></i></a>
+              <a href="" class="text-white transition-colors duration-200 hover:text-blue-300"><i
+                  class="fa-brands fa-instagram"></i></a>
+              <a href="" class="text-white transition-colors duration-200 hover:text-blue-300"><i
+                  class="fa-brands fa-linkedin"></i></a>
+              <a href="" class="text-white transition-colors duration-200 hover:text-blue-300"><i
+                  class="fa-brands fa-tiktok"></i></a>
+            </div>
+          </div>
+          <div>
+            <h3 class="mb-6 text-base font-semibold text-white">Navigation</h3>
+            <ul class="space-y-4">
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Home</a></li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Plans</a>
+              </li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">eSIM</a></li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Coverage</a>
+              </li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Business</a>
+              </li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Help &
+                  Support</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="mb-6 text-base font-semibold text-white">Information</h3>
+            <ul class="space-y-4">
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">About Us</a>
+              </li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Careers</a>
+              </li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Press</a>
+              </li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Partners</a>
+              </li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Trams &
+                  Conditions</a></li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Privacy
+                  Policy</a></li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Legal
+                  Notice</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="mb-6 text-base font-semibold text-white">Contact</h3>
+            <ul class="space-y-4">
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">08009 800
+                  100</a></li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400"
+                  href="">support@novasky.ch</a></li>
+              <li><a class="text-sm text-white transition-colors duration-200 hover:text-cyan-400" href="">Mon – Sun:
+                  8:00 AM – 8:00 PM</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="mb-6 text-base font-semibold text-white">
+              Download The App
+            </h3>
+
+            <div class="flex flex-col gap-4">
+              <a href=""
+                class="inline-flex items-center gap-3 rounded-md border border-white/30 bg-black px-4 py-3 text-white transition-colors duration-200 hover:border-white">
+
+                <i class="fa-brands fa-apple text-xl"></i>
+
+                <div>
+                  <span class="whitespace-nowrap inline-flex text-xs leading-tight">
+                    Download on the
+                  </span>
+                  <span class="block text-sm font-semibold">
+                    App Store
+                  </span>
+                </div>
+
+              </a>
+              <a href=""
+                class="inline-flex items-center gap-3 rounded-md border border-white/30 bg-black px-4 py-3 text-white transition-colors duration-200 hover:border-white">
+
+                <i class="fa-brands fa-google-play text-xl"></i>
+
+                <div>
+                  <span class="inline-flex whitespace-nowrap text-xs leading-tight">
+                    Download on the
+                  </span>
+                  <span class="block text-sm font-semibold">
+                    Google Play
+                  </span>
+                </div>
+
+              </a>
+
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="mt-15 bottom-0 flex flex-col items-start justify-between gap-6 border-t border-white/15 p-10 sm:flex-row sm:items-center lg:mt-20 lg:pt-12">
+        <p class="text-sm text-white">© 2026 NovaSky. All Rights Reserved.</p>
+        <button type="button" class="inline-flex items-center gap-2 text-sm font-medium text-white">English <i
+            class="fa-solid fa-angle-down"></i></button>
+      </div>
+
+    </footer>
+  </footer>
+</body>
+
+</html>
